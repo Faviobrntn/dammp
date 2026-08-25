@@ -1,3 +1,5 @@
+
+
 # DAMMP (Docker Apache Mysql Mongo PHP)
 
 Esta es una opción para desarrolladores que tienen varios proyectos PHP en distintas versiones. Le facilita tener todo en un solo lugar y a la vez poder probar un mismo proyecto en varias versiones.
@@ -5,6 +7,7 @@ Docker debe estar instalado y corriendo en el Sistema Operativo.
 
 ## Contenido:
 - MySQL 5.7
+- Mongo
 - PHPMyAdmin
 - Versiones de PHP configuradas: 
     - php 5.6
